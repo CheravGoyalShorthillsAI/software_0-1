@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* Hide Mermaid error messages and tooltips */
+.mermaidTooltip,
+.error-icon,
+.error-text {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+/* Hide any error SVGs from Mermaid */
+svg[aria-roledescription="error"],
+body > svg[id*="mermaid"][aria-roledescription="error"] {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+/* Additional cleanup for any stray Mermaid error elements */
+.mermaid-error,
+[id*="mermaid-"][id*="error"] {
+  display: none !important;
+  visibility: hidden !important;
+}
